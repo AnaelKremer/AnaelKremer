@@ -4,11 +4,9 @@
 >
 > Richard Feynman
 
-![LODEX](https://img.shields.io/badge/LODEX-CNRS-blue)
+![LODEX](https://img.shields.io/badge/LODEx-CNRS-blue)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
 ![Lodash](https://img.shields.io/badge/Lodash-4.17-blue)
-![EZS](https://img.shields.io/badge/EZS-Data%20Processing-blue)
-![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?logo=gnubash&logoColor=white)
 
 I'm not a developer, but I love tinkering with algorithmic problems, exploring data transformations, automating repetitive tasks, and experimenting with Lodash, Lodex, EZS and more...
 
@@ -54,8 +52,7 @@ Lodex is particularly useful for turning complex datasets into **accessible, exp
 
 #### 🎓 El Professor LODEX
 
-![Release](https://img.shields.io/github/v/release/AnaelKremer/el-professor-lodex)
-![License](https://img.shields.io/github/license/AnaelKremer/el-professor-lodex)
+**License:** CeCILL 2.1
 
 An interactive command-line assistant designed to simplify the configuration and administration of Lodex instances.
 
@@ -76,10 +73,6 @@ Its purpose is not to deliver a ready-made Lodex website, but to help users focu
 
 > 🎓 *I take care of the technical stuff, you make the choices!*
 
-[![Stars](https://img.shields.io/github/stars/AnaelKremer/el-professor-lodex)](https://github.com/AnaelKremer/el-professor-lodex/stargazers)
-[![Forks](https://img.shields.io/github/forks/AnaelKremer/el-professor-lodex)](https://github.com/AnaelKremer/el-professor-lodex/forks)
-![Last commit](https://img.shields.io/github/last-commit/AnaelKremer/el-professor-lodex)
-
 🔗 [Explore the project](https://github.com/AnaelKremer/el-professor-lodex) · [Latest release](https://github.com/AnaelKremer/el-professor-lodex/releases/latest)
 
 #### 📈 Lodex Instance Monitoring
@@ -87,10 +80,6 @@ Its purpose is not to deliver a ready-made Lodex website, but to help users focu
 A monitoring workflow designed to track the evolution of Lodex instances over time.
 
 It provides monthly monitoring, historical snapshots, data aggregation workflows and automatic detection of deleted instances.
-
-[![Stars](https://img.shields.io/github/stars/AnaelKremer/lodex-instance-monitoring)](https://github.com/AnaelKremer/lodex-instance-monitoring/stargazers)
-[![Forks](https://img.shields.io/github/forks/AnaelKremer/lodex-instance-monitoring)](https://github.com/AnaelKremer/lodex-instance-monitoring/forks)
-![Last commit](https://img.shields.io/github/last-commit/AnaelKremer/lodex-instance-monitoring)
 
 🔗 [Explore the project](https://github.com/AnaelKremer/lodex-instance-monitoring)
 
@@ -104,10 +93,6 @@ Applied to a bibliographic corpus exported at the author level, this workflow ai
 
 The objective is to produce consolidated author data suitable for exploration and analysis in Lodex.
 
-[![Stars](https://img.shields.io/github/stars/AnaelKremer/desambiguisation-normalisation-d-auteurs)](https://github.com/AnaelKremer/desambiguisation-normalisation-d-auteurs/stargazers)
-[![Forks](https://img.shields.io/github/forks/AnaelKremer/desambiguisation-normalisation-d-auteurs)](https://github.com/AnaelKremer/desambiguisation-normalisation-d-auteurs/forks)
-![Last commit](https://img.shields.io/github/last-commit/AnaelKremer/desambiguisation-normalisation-d-auteurs)
-
 🔗 [Explore the project](https://github.com/AnaelKremer/desambiguisation-normalisation-d-auteurs)
 
 #### 📂 POC — EAD XML to JSONL
@@ -116,19 +101,11 @@ A proof of concept exploring the transformation of hierarchical archival descrip
 
 The objective is to make complex archival metadata accessible and explorable within Lodex while preserving hierarchical relationships.
 
-[![Stars](https://img.shields.io/github/stars/AnaelKremer/POC-loader-EADXML-to-JSONL)](https://github.com/AnaelKremer/POC-loader-EADXML-to-JSONL/stargazers)
-[![Forks](https://img.shields.io/github/forks/AnaelKremer/POC-loader-EADXML-to-JSONL)](https://github.com/AnaelKremer/POC-loader-EADXML-to-JSONL/forks)
-![Last commit](https://img.shields.io/github/last-commit/AnaelKremer/POC-loader-EADXML-to-JSONL)
-
 🔗 [Explore the project](https://github.com/AnaelKremer/POC-loader-EADXML-to-JSONL)
 
 #### 🔍 RnsrLearnDetect Validation
 
 A data processing workflow designed to assess the relevance of research structure identifiers (RNSR) returned by the rnsrLearnDetect web service against the affiliation addresses submitted to it.
-
-[![Stars](https://img.shields.io/github/stars/AnaelKremer/RnsrLearnDetect-s-Validation)](https://github.com/AnaelKremer/RnsrLearnDetect-s-Validation/stargazers)
-[![Forks](https://img.shields.io/github/forks/AnaelKremer/RnsrLearnDetect-s-Validation)](https://github.com/AnaelKremer/RnsrLearnDetect-s-Validation/forks)
-![Last commit](https://img.shields.io/github/last-commit/AnaelKremer/RnsrLearnDetect-s-Validation)
 
 🔗 [Explore the project](https://github.com/AnaelKremer/RnsrLearnDetect-s-Validation)
 
@@ -139,10 +116,6 @@ A data processing workflow designed to assess the relevance of research structur
 Training materials developed for internal workshops at Inist–CNRS, focusing on the use of Lodash for data transformation within Lodex.
 
 The aim is to help users understand, combine and apply Lodash functions to practical data processing problems.
-
-[![Stars](https://img.shields.io/github/stars/AnaelKremer/Atelier-Lodash-usage-Lodex)](https://github.com/AnaelKremer/Atelier-Lodash-usage-Lodex/stargazers)
-[![Forks](https://img.shields.io/github/forks/AnaelKremer/Atelier-Lodash-usage-Lodex)](https://github.com/AnaelKremer/Atelier-Lodash-usage-Lodex/forks)
-![Last commit](https://img.shields.io/github/last-commit/AnaelKremer/Atelier-Lodash-usage-Lodex)
 
 🔗 [Explore the project](https://github.com/AnaelKremer/Atelier-Lodash-usage-Lodex)
 
